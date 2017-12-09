@@ -1,0 +1,2 @@
+Spring에서 제공하는 MVC기능을 활용하여 MVC개념을 이해하고 dispathcer servlet기능 및 database connect, variable annotation을 습득할 수 있다. 또한 Spring에서 제공하는 기능 및 개발자가 해야 하는 일을 명확히 이해 할 수 있는 예제이다.
+![](https://justforchangesake.files.wordpress.com/2014/05/spring-mvc.jpg)
